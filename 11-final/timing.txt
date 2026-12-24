@@ -1,0 +1,4 @@
+# From an emulated RP2040 (rp2040js 1.4.4), and not from a real board. It does not count the waits for the flash chip.
+# model 191464 bytes, arena 1604 bytes used
+# features: least 146 us, mean 147 us, most 147 us
+# model: least 22404 us, mean 22439 us, most 22456 us

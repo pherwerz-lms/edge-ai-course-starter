@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Pherwerz LMS",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-pi-pico", "id": "pico", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "imu1", "top": 80, "left": 160, "attrs": { "accelX": "0.12", "accelY": "-0.35", "accelZ": "0.9", "rotationX": "20", "rotationY": "-15", "rotationZ": "5", "temperature": "25" } },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 220, "left": -160, "attrs": { "color": "green", "key": "r" } },
+    { "type": "wokwi-led", "id": "led1", "top": 120, "left": -120, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 185, "left": -90, "attrs": { "value": "330" } }
+  ],
+  "connections": [
+    ["pico:GP0", "$serialMonitor:RX", "", []],
+    ["pico:GP1", "$serialMonitor:TX", "", []],
+    ["pico:GP4", "imu1:SDA", "green", []],
+    ["pico:GP5", "imu1:SCL", "gold", []],
+    ["pico:3V3", "imu1:VCC", "red", []],
+    ["pico:GND.8", "imu1:GND", "black", []],
+    ["pico:GP14", "btn1:1.r", "blue", []],
+    ["btn1:2.r", "pico:GND.3", "black", []],
+    ["pico:GP15", "r1:2", "green", []],
+    ["r1:1", "led1:A", "green", []],
+    ["led1:C", "pico:GND.4", "black", []]
+  ],
+  "dependencies": {}
+}

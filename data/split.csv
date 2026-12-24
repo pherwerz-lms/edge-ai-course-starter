@@ -1,0 +1,13 @@
+session,part
+p1.s1,train
+p1.s2,train
+p2.s1,train
+p2.s2,train
+p3.s1,train
+p3.s2,train
+p4.s1,train
+p4.s2,train
+p5.s1,validation
+p5.s2,validation
+p6.s1,test
+p6.s2,test

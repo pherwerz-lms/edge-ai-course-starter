@@ -1,0 +1,34 @@
+Edge Impulse, public project 14299 "Tutorial: Continuous motion recognition", version 14
+https://studio.edgeimpulse.com/public/14299/latest, read without an account on 24 December 2026.
+Copied from the pages Create impulse, Spectral features, Classifier and Deployment.
+Licence of the project: BSD 3-Clause Clear, EdgeImpulse Inc.
+
+TIME SERIES DATA
+  Input axes (3)                 accX, accY, accZ
+  Window size                    2,000 ms
+  Window increase (stride)       240 ms
+  Frequency                      62.5 Hz
+
+SPECTRAL FEATURES
+  Data in training set           12m 47s
+  Classes                        4 (idle, snake, updown, wave)
+  Training windows               2,554
+  Processing time                4 ms
+  Peak RAM usage                 2 KB
+
+CLASSIFIER
+  Input layer                    39 features
+  Dense layer                    20 neurons
+  Dense layer                    10 neurons
+  Output layer                   4 classes
+  Model version                  Quantized (int8)
+  Accuracy (validation set)      99.6%
+  Inferencing time               1 ms
+  Peak RAM usage                 1.4K
+  Flash usage                    15.9K
+
+DEPLOYMENT
+  Target                         Infineon PSoC6 CY8C624 (Cortex-M4F 150 MHz)
+  Library                        C++ library
+  EON Compiler                   Same accuracy, 54% less RAM, 60% less ROM.
+  Latency                        spectral features 4 ms, classifier 1 ms, total 5 ms

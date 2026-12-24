@@ -1,0 +1,6 @@
+{
+  "tiny": { "input": "features", "layers": [3], "epochs": 100 },
+  "small": { "input": "features", "layers": [16], "epochs": 100 },
+  "medium": { "input": "features", "layers": [128, 64], "epochs": 100 },
+  "raw": { "input": "window", "layers": [32], "epochs": 100 }
+}

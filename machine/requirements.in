@@ -1,0 +1,6 @@
+# What the course asks for. requirements.txt holds this and everything it needs, each at a fixed version.
+# TensorFlow without the parts for a graphics card exists for Intel and AMD only. On ARM the ordinary one has none.
+tensorflow-cpu==2.22.1 ; platform_machine == "x86_64"
+tensorflow==2.22.1 ; platform_machine != "x86_64"
+ai-edge-litert==2.5.0
+matplotlib==3.11.2

@@ -1,0 +1,24 @@
+# From an emulated RP2040 (rp2040js 1.4.4), and not from a real board. It does not count the waits for the flash chip.
+model 191464 bytes
+arena 1604 bytes used
+ 1 idle     -64  -64  -64  -64
+ 2 idle     -64  -64  -64  -64
+ 3 idle     -64  -64  -64  -64
+ 4 idle     -64  -64  -64  -64
+ 5 idle     -64  -64  -64  -64
+ 6 idle     -64  -64  -64  -64
+ 7 idle     -64  -64  -64  -64
+ 8 idle     -64  -64  -64  -64
+ 9 idle     -64  -64  -64  -64
+10 idle     -64  -64  -64  -64
+11 idle     -64  -64  -64  -64
+12 idle     -64  -64  -64  -64
+13 idle     -64  -64  -64  -64
+14 idle     -64  -64  -64  -64
+15 idle     -64  -64  -64  -64
+16 idle     -64  -64  -64  -64
+17 idle     -64  -64  -64  -64
+18 idle     -64  -64  -64  -64
+19 idle     -64  -64  -64  -64
+20 idle     -64  -64  -64  -64
+5 of 20 correct

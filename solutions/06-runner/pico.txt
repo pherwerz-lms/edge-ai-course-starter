@@ -1,0 +1,24 @@
+# From an emulated RP2040 (rp2040js 1.4.4), and not from a real board. It does not count the waits for the flash chip.
+model 2440 bytes
+arena 708 bytes used
+ 1 circle  -118 -128 -128  118
+ 2 lift     -85 -128   85 -128
+ 3 circle   -87 -120 -128   78
+ 4 circle  -101 -125 -128   98
+ 5 idle      50  -92  -92 -121
+ 6 lift    -118 -128  118 -128
+ 7 wave    -112  106 -128 -122
+ 8 wave    -112  111 -128 -128
+ 9 idle     123 -126 -126 -127
+10 idle      26  -38 -127 -117
+11 idle      19  -99  -78  -99
+12 lift    -122 -128  122 -128
+13 idle     126 -128 -126 -128
+14 idle      57 -124  -64 -125
+15 idle       6 -112  -49 -101
+16 circle  -118 -128 -128  118
+17 circle  -122 -125 -128  119
+18 idle     123 -126 -126 -127
+19 wave    -101   99 -128 -126
+20 wave    -119   93 -128 -102
+17 of 20 correct

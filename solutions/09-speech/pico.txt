@@ -1,0 +1,10 @@
+# From an emulated RP2040 (rp2040js 1.4.4), and not from a real board. It does not count the waits for the flash chip.
+clip 1: unknown  -128  127 -128 -128  features 114 ms, model 165 ms
+clip 2: yes      -128 -128  127 -128  features 114 ms, model 165 ms
+clip 3: silence   120 -125 -126 -125  features 114 ms, model 165 ms
+clip 4: no       -128 -128 -128  127  features 114 ms, model 165 ms
+clip 5: no       -128 -127 -128  127  features 114 ms, model 165 ms
+clip 6: yes      -128 -128  127 -128  features 113 ms, model 165 ms
+clip 7: unknown  -128  122 -123 -127  features 114 ms, model 165 ms
+clip 8: silence   127 -128 -128 -128  features 114 ms, model 165 ms
+arena 8440 bytes used

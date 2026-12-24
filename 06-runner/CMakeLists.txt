@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.13...4.2)
+
+include(${CMAKE_CURRENT_LIST_DIR}/../firmware/common/tflm.cmake)
+if(NOT PC)
+  set(PICO_BOARD pico CACHE STRING "The board")
+  include($ENV{PICO_SDK_PATH}/external/pico_sdk_import.cmake)
+endif()
+
+project(runner C CXX ASM)
+set(CMAKE_C_STANDARD 17)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(runner main.c windows.c)
+use_model(runner)
+
+if(NOT PC)
+  pico_sdk_init()
+  target_link_libraries(runner pico_stdlib)
+  pico_enable_stdio_uart(runner 1)
+  pico_enable_stdio_usb(runner 0)
+  pico_add_extra_outputs(runner)
+endif()

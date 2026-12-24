@@ -1,0 +1,4 @@
+model 2440 bytes
+Didn't find op for builtin opcode 'SOFTMAX'
+Failed to get registration from op code SOFTMAX
+classifier_init: error -31

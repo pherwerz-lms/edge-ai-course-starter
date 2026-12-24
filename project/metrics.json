@@ -1,0 +1,31 @@
+{
+  "budget": {
+    "flash_bytes": 0,
+    "arena_bytes": 0,
+    "time_us": 0
+  },
+  "flash_bytes": 0,
+  "arena_bytes": 0,
+  "time_us": {
+    "least": 0,
+    "mean": 0,
+    "most": 0
+  },
+  "test_windows": 0,
+  "correct": {
+    "baseline": 0,
+    "float": 0,
+    "int8": 0,
+    "replay": 0
+  },
+  "changed_by_quantising": 0,
+  "live_correct": 0,
+  "idle_seconds": 120,
+  "false_triggers": 0,
+  "improvement": {
+    "changed": "one sentence",
+    "measure": "what the two numbers are",
+    "before": 0,
+    "after": 0
+  }
+}

@@ -1,0 +1,8 @@
+build/
+build-*/
+out/
+.venv/
+__pycache__/
+08-edge-impulse/upload/
+gesture-project/
+my-data/

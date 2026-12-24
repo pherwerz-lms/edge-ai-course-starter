@@ -1,0 +1,9 @@
+model 2440 bytes
+Failed to allocate tail memory. Requested: 48, available 0, missing: 48
+Failed to allocate tail memory. Requested: 48, available 0, missing: 48
+Failed to allocate tail memory. Requested: 56, available 8, missing: 48
+Failed to allocate temp memory. Requested: 32, available 8, missing: 24
+Failed to allocate temp. memory for tensor 0, subgraph 0
+tensorflow/lite/micro/kernels/fully_connected.cc:48 input != nullptr was not true.
+Node FULLY_CONNECTED (number 0) failed to prepare with status 1
+classifier_init: error -31

@@ -1,0 +1,6 @@
+[project]
+name = "edge-tools"
+version = "1.0.0"
+description = "Scripts that run on the computer itself, beside the practice machine"
+requires-python = ">=3.13"
+dependencies = ["pyserial==3.5"]

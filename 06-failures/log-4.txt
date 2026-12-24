@@ -1,0 +1,2 @@
+model 2440 bytes
+classifier_init: error -30
